@@ -1,0 +1,38 @@
+import random
+
+def escape_prison():
+    print("🔒 Welcome, Prisoner!")
+    print("The guard whispers: 'Guess my secret number between 1 and 10.'")
+    print("You only have 3 attempts... or you stay locked up forever!\n")
+
+    # Secret number
+    ________________________________________
+	 ________________________________________
+
+    while attempts > 0:
+        try:
+            # Get player's guess
+            guess = int(input(f"Enter your guess (1-10). Attempts left: {attempts}: "))
+
+            # Validate input
+            if _____________________:
+                print("Invalid number! Choose between 1 and 10.")
+                continue
+
+            # Check guess
+            if ______________________:
+                print("\nYou guessed it! The cell door creaks open... You're free!")
+                break
+            else:
+                attempts -= 1
+                if attempts > 0:
+                    hint = "too low" if guess < secret_number else "too high"
+                    print(f"❌ Wrong guess! Your guess is {hint}. Try again!\n")
+                else:
+                    print(f"\n💀 You're out of chances. The guard laughs... The number was {secret_number}.")
+                    print("You remain locked in the cell forever.")
+        except ValueError:
+            print("Invalid input! Please enter a number between 1 and 10.\n")
+
+# Run the game
+_____________________
